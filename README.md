@@ -16,3 +16,5 @@ Data Scientist in Karachi, working on simulation and systems engineering for aut
 **Stack:** Python, C++, ROS 2, SQL, TypeScript, REST APIs, GCP, Git
 
 Most of my work code is private. This page holds personal and older projects.
+
+[LinkedIn](https://www.linkedin.com/in/saad-ai/)
