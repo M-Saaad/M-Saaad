@@ -1,20 +1,29 @@
-# Hi, I'm Muhammad Saad
+# Muhammad Saad
 
-Data Scientist in Karachi, working on simulation and systems engineering for autonomous driving.
+**Data Scientist · Simulation and Systems Engineering for Autonomous Driving**
 
-**Now: covolv.ai (since Nov 2023)**
-- Simulation scenes and test scenarios for driving software
-- KPIs and evaluation of driving software performance
-- Sensor data processing and analysis
-- Map creation, checks and alignment
-- Python tools for systems engineering, and backend APIs
+I work at covolv.ai on simulation and systems engineering for autonomous driving, building the tools teams use to test, measure and improve driving software. Before that, I built data pipelines and machine learning systems.
 
-**Before**
-- Office Field: data pipelines on GCP for stock and crypto data, dashboards, later team lead
-- Digital Landscape: machine learning engineer, chatbots and computer vision (OCR)
+### Focus areas
+- Simulation scenes and scenario design for driving software
+- Performance KPIs and evaluation
+- Sensor data processing and map data
+- Python tooling and backend APIs for engineering teams
 
-**Stack:** Python, C++, ROS 2, SQL, TypeScript, REST APIs, GCP, Git
+### Tech stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat&logo=ros&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-Most of my work code is private. This page holds personal and older projects.
+### Experience
+- **covolv.ai** · Data Scientist, Simulation & Systems Engineering · 2023 to present
+- **Office Field** · Data pipelines and dashboards, later team lead · 2022 to 2023
+- **Digital Landscape** · Machine Learning Engineer · 2020 to 2023
 
-[LinkedIn](https://www.linkedin.com/in/saad-ai/)
+Most of my professional work is in private repositories.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saad-ai/)
